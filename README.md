@@ -29,7 +29,7 @@ This detection targets **Event ID 4625 (failed logon)** with **Logon Type 3 (net
 | Alert schedule | Every 5 minutes |
 | Lookback window | Last 15 minutes |
 | Threshold | fails ≥ 5 |
-| Throttle | 30 minutes |
+| Throttle | 15 minutes |
 | Severity | Medium |
 
 ### Detection Logic Summary
