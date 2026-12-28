@@ -54,7 +54,7 @@ This detection targets **Event ID 4625 (failed logon)** with **Logon Type 3 (net
 - `detections/` — SPL detection logic
 - `runbooks/` — SOC mini runbook (triage notes)
 - `screenshots/` — evidence of alerting working in Splunk
-- `notes/` — planned enhancements
+- `docs/` — planned enhancements
 
 ## Incident Response Runbook
 
@@ -65,4 +65,4 @@ A mini SOC runbook was created for analyst triage and investigation.
 
 
 ### Future Improvements
-See: `notes/future_improvements.md`
+See: [docs/future_improvements.md](docs/future_improvements.md)
